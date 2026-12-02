@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 1367
+# 规则统计: 1368
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.avax.network
@@ -1051,6 +1051,7 @@ DOMAIN-SUFFIX,signal.art
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,signalusers.org
 DOMAIN-SUFFIX,silca.cc
+DOMAIN-SUFFIX,singaporeair.com
 DOMAIN-SUFFIX,sk
 DOMAIN-SUFFIX,sketch.cloud
 DOMAIN-SUFFIX,sketch.com
