@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 874
+# 规则统计: 877
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
@@ -93,6 +93,8 @@ DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,6600.org
 DOMAIN-SUFFIX,66law.cn
 DOMAIN-SUFFIX,71.am.com
+DOMAIN-SUFFIX,71edge.com
+DOMAIN-SUFFIX,71edge.net
 DOMAIN-SUFFIX,7766.org
 DOMAIN-SUFFIX,8686c.com
 DOMAIN-SUFFIX,88.com
@@ -810,6 +812,7 @@ DOMAIN-SUFFIX,wpscdn.cn
 DOMAIN-SUFFIX,wpscdn.com
 DOMAIN-SUFFIX,wscn.net
 DOMAIN-SUFFIX,wukong.com
+DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,x3322.net
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xiachufang.com
