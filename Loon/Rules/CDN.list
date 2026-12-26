@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4789
+# 规则统计: 4792
 
 DOMAIN,0x0.st
 DOMAIN,3dna.nationbuilder.com
@@ -165,6 +165,7 @@ DOMAIN,assets.cloudpilot.ai
 DOMAIN,assets.cmcmarkets.com
 DOMAIN,assets.codeguru.com
 DOMAIN,assets.codepen.io
+DOMAIN,assets.coderabbit.ai
 DOMAIN,assets.coinbase.com
 DOMAIN,assets.coingecko.com
 DOMAIN,assets.context.ly
@@ -2176,6 +2177,7 @@ DOMAIN,media.infosec.exchange
 DOMAIN,media.inhumanity.com
 DOMAIN,media.invisioncic.com
 DOMAIN,media.istockphoto.com
+DOMAIN,media.jewelfeed.com
 DOMAIN,media.karousell.com
 DOMAIN,media.kit.com
 DOMAIN,media.lantern.io
@@ -3808,6 +3810,7 @@ DOMAIN-SUFFIX,edgeone.app
 DOMAIN-SUFFIX,edgestorewebcdn.azureedge.net
 DOMAIN-SUFFIX,eggjs.org
 DOMAIN-SUFFIX,ehgt.org
+DOMAIN-SUFFIX,elfsightcdn.com
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,embedgram.com
 DOMAIN-SUFFIX,emotivecdn.io
